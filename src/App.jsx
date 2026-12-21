@@ -1,8 +1,7 @@
-import Game from './tutorial/Game.jsx'
-import './tutorial/game.css';
+import Calendario from './Calendario.jsx'
 
 function App() {
-  return <Game />
+  return <Calendario />
 }
 
 export default App
