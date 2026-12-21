@@ -1,4 +1,4 @@
-import Calendario from './Calendario.jsx'
+import Calendario from './Calendario'
 
 function App() {
   return <Calendario />
